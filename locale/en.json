@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Desktop mouse",
+    "description": "Lets the agent drive the real Windows pointer: move, click, drag, scroll. Locked by default; it unlocks only after you ask and approve, and expires on its own.",
+    "detail": "docs/DETAIL.md"
+  }
+}
