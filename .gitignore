@@ -1,0 +1,4 @@
+.runtime/
+helper/*.exe
+node_modules/
+*.log
