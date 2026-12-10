@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "桌面鼠标",
+    "description": "让 agent 操作 Windows 上的真实鼠标：移动、点击、拖拽、滚轮。默认锁定，只有你明确要求并批准后才解锁，到时自动失效。",
+    "detail": "docs/DETAIL.md"
+  }
+}
