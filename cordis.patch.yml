@@ -1,0 +1,10 @@
+﻿- insert:
+    - id: mouse
+      name: 'dsh-mouse-control'
+      config:
+        requireApproval: true
+        armMinutes: 5
+        audit: true
+        autoElevate: false
+        port: 47841
+

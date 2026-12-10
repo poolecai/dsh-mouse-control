@@ -1,0 +1,39 @@
+﻿{
+    "name":  "dsh-mouse-control",
+    "version":  "0.1.0",
+    "private":  false,
+    "type":  "module",
+    "description":  "Desktop mouse control for DSH (Windows): armed-on-demand pointer injection via a resident C# helper.",
+    "exports":  {
+                    ".":  "./index.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg"
+                },
+    "files":  [
+                  "index.js",
+                  "cordis.patch.yml",
+                  "helper/MouseCore.cs",
+                  "locale/*.json",
+                  "docs",
+                  "icon.svg",
+                  "README.md",
+                  "LICENSE"
+              ],
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           }
+            },
+    "repository":  {
+                       "type":  "git",
+                       "url":  "git+https://github.com/USERNAME/dsh-mouse-control.git"
+                   },
+    "keywords":  [
+                     "dsh",
+                     "plugin",
+                     "mouse",
+                     "automation",
+                     "windows",
+                     "cdp"
+                 ]
+}
